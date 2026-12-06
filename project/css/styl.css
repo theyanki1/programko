@@ -684,6 +684,7 @@ h2 {
   justify-content: center;
   gap: 12px;
   margin: 0 auto 10px;
+  z-index: 3;
 }
 
 .autor-spojeni img {
@@ -1162,18 +1163,20 @@ footer nav a {
 
 @media (max-width: 700px) {
   .autor-hero {
-    min-height: 0;
-    display: block;
-    padding: 18px 14px;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 80px 14px 18px;
   }
 
   .autor-hero::after {
     /* Vlna schova pouze spodni okraj postav */
-    background-position: center calc(100% - 50px);
+    background-position: center calc(100% - 125px);
   }
 
   .autor-hero-leva, .autor-hero-prava {
-    top: 55px;
+    top: 115px;
     width: 45vw;
     max-width: none;
   }
@@ -1220,7 +1223,15 @@ footer nav a {
   }
 
   .autor-hero-obsah {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
     padding-bottom: 0;
+  }
+
+  .autor-hero-sdeleni {
+    /* Nadpis a tlacitka drzi u sebe dole pod obrazky */
+    margin-top: auto;
   }
 
   .autor-hero-texty {
