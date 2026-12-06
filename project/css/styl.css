@@ -1179,8 +1179,8 @@ footer nav a {
   .autor-hero::after {
     /* Vlna prekryje ustrizeny spodek fotek */
     inset: auto 0 0;
-    height: calc(120vw + 115px);
-    max-height: 615px;
+    height: calc(120vw + 170px);
+    max-height: 670px;
     background-position: center bottom;
   }
 
