@@ -1211,6 +1211,10 @@ footer nav a {
     font-size: 20px;
   }
 
+  .autor-hero .autor-spojeni {
+    top: 12px;
+  }
+
   .autor-hero h1 {
     font-size: 13vw;
     white-space: nowrap;
