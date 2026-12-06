@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chci učit | Programko na Čichně</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dongle:wght@400;700&amp;family=Manrope:wght@200..800&amp;display=swap">
+  <link rel="stylesheet" href="css/styl.css">
+  <script src="js/menu.js"></script>
+  <link rel="icon" type="image/svg+xml" href="obrazky/favicon-programko.svg">
+</head>
+<body>
+  <header>
+    <a class="znacka" href="index.html"><img src="obrazky/logo-programko.png" alt="<p>rograMko"></a>
+    <button class="burger" type="button" aria-label="Otevřít menu" onclick="prepnoutMenu()">☰</button>
+    <nav class="horni-menu" id="horni-menu">
+      <a href="index.html">Domů</a>
+      <a href="vzdelavani.html">Vzdělávání</a>
+      <a href="o-projektu.html">O projektu</a>
+      <a href="o-autorovi.html">O autorovi</a>
+    </nav>
+  </header>
+
+  <main class="stranka stranka-prispevek">
+    <h1>Chci učit</h1>
+    <p>Máš zápisky, dobrý příklad nebo nápad, jak spolužákům vysvětlit látku? Přidej lekci do Programka. Můžeš připravit celý obsah, nebo mi poslat jen podklady a domluvíme se.</p>
+
+    <div class="prispevek-blok">
+      <h2>Než začneš</h2>
+      <ol>
+        <li>Vyber ročník, předmět a téma. Napiš, co už mají studenti znát.</li>
+        <li>Rozděl látku na jednotlivé hodiny a lekce. U každé hodiny napiš cíl, osnovu, přibližný čas a úkol k procvičení.</li>
+        <li>Klidně si nech od AI připravit první přehled a návrh pořadí témat. Pak všechno porovnej se školními podklady a vyzkoušej příklady sám.</li>
+      </ol>
+    </div>
+
+    <div class="prispevek-blok">
+      <h2>Co má obsahovat jedna lekce</h2>
+      <ul>
+        <li>Název, ročník, předmět a jeden jasný výukový cíl.</li>
+        <li>Lidsky napsanou teorii: co věc dělá, proč se učí a jak funguje. U HTML vysvětli značku a každý použitý atribut; u CSS vlastnosti a hodnoty; u JavaScriptu použité příkazy.</li>
+        <li>Celý jednoduchý příklad kódu a jeho výstup. V kódu tučně označ jen část, kterou lekce právě vysvětluje.</li>
+        <li>Krátký úkol, na kterém si student látku sám zkusí.</li>
+        <li>Podklady a zdroje, ze kterých jsi vycházel. Obrázky a videa používej jen tehdy, když je smíš sdílet.</li>
+      </ul>
+      <p>Na webu drž stejný styl: přehledný výběr lekcí, samostatná teorie, celý kód s výstupem a nahoře prostor 16:9 pro motion ukázku nebo video. Piš česky a tak, aby tomu rozuměl i student, který byl na hodině poprvé. Pro samotný web používej jen HTML, CSS a JavaScript z probírané látky.</p>
+    </div>
+
+    <div class="prispevek-blok">
+      <h2>Umíš pracovat s GitHubem?</h2>
+      <p>Celý projekt má být veřejný. Až zveřejním odkaz na repozitář, můžeš přispět takto:</p>
+      <ol>
+        <li>Na stránce původního repozitáře klikni na <strong>Fork</strong>. Vznikne tvoje vlastní kopie.</li>
+        <li>Ve svém forku založ novou větev pro lekci. Repozitář si můžeš stáhnout přes <strong>Code → Clone</strong>, nebo soubory upravit přímo na GitHubu.</li>
+        <li>Obsah webu patří do složky <strong>project</strong>. Lekce PROG 2 jsou v <strong>project/it3/prog2.html</strong>, odkazy na videa v <strong>project/js/videa.js</strong> a obrázky v <strong>project/obrazky</strong>. Původní školní materiály patří do <strong>dump</strong>.</li>
+        <li>Doplň lekci, případně vlastní motion ukázku a odkaz na video. Pokud video ještě nemáš, nech odkaz prázdný. Zkus stránku na počítači i na mobilu a ověř, že kód i výstup souhlasí.</li>
+        <li>Změny ulož jako commit, nahraj je do svého forku a otevři <strong>Pull request</strong> do původního repozitáře. Do popisu napiš ročník, předmět, nové lekce, zdroje a co jsi vyzkoušel.</li>
+      </ol>
+      <p>Dokud tu není odkaz na náš repozitář, můžeš mi poslat návrh lekce přes kontakty dole. Postup pro fork a Pull request popisuje také <a href="https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo">GitHub Docs</a>.</p>
+    </div>
+
+    <div class="prispevek-blok">
+      <h2>Chceš připravit motion ukázku s AI?</h2>
+      <p>V projektu je připravený skill <strong>agents/skills/motion-lekce/SKILL.md</strong>. Popisuje, jak rozdělit jednu myšlenku na jednoduché vizuální kroky bez dlouhého textu a bez progress baru. Hotová ukázka má být čitelná v ploše 16:9 i na telefonu.</p>
+      <ul>
+        <li><strong>Codex:</strong> zkopíruj složku motion-lekce do <strong>.agents/skills/</strong> ve svém forku.</li>
+        <li><strong>Claude Code:</strong> zkopíruj ji do <strong>.claude/skills/</strong> a vyvolej <strong>/motion-lekce</strong>.</li>
+        <li><strong>ChatGPT:</strong> přilož soubor SKILL.md k zadání a napiš, kterou lekci má ukázka vysvětlit.</li>
+      </ul>
+      <p>AI dej ročník, téma, cíl hodiny a školní podklady. Výsledek si sám projdi: student musí bez hádání poznat vstup, změnu a výsledek. <a href="https://code.claude.com/docs/en/skills">Návod Claude Code</a> a <a href="https://learn.chatgpt.com/docs/build-skills">návod Codex</a> vysvětlují umístění skillů.</p>
+    </div>
+
+    <div class="prispevek-blok">
+      <h2>Nepracuješ s kódem?</h2>
+      <p>To vůbec nevadí. Pošli mi na Teams nebo e-mailem:</p>
+      <ul>
+        <li>ročník, předmět, téma a pořadí hodin;</li>
+        <li>co už studenti znají a co se mají naučit;</li>
+        <li>své zápisky, vysvětlení, příklady a zadání úkolů;</li>
+        <li>představu, jak má vypadat stránka nebo motion ukázka, a odkazy na zdroje.</li>
+      </ul>
+      <p>Stačí i rozpracovaný návrh. Společně domluvíme, co doplnit a jak to dostat na web.</p>
+    </div>
+
+    <div class="prispevek-kontakt">
+      <h2>Ozvi se mi</h2>
+      <p><strong>Teams:</strong> vyhledej mě podle školního e-mailu <strong>st026329@student.cichnovabrno.cz</strong></p>
+      <p><strong>E-mail:</strong> <a href="mailto:st026329@student.cichnovabrno.cz">st026329@student.cichnovabrno.cz</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <a class="znacka" href="index.html"><img src="obrazky/logo-programko.png" alt="<p>rograMko"></a>
+      <p>© 2026 Programko na Čichně</p>
+    </div>
+    <nav>
+      <a href="vzdelavani.html">Vzdělávání</a>
+      <a href="o-projektu.html">O projektu</a>
+      <a href="o-autorovi.html">O autorovi</a>
+      <a href="zdroje.html">Zdroje</a>
+    </nav>
+  </footer>
+</body>
+</html>

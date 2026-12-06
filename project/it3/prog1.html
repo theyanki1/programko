@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT3 · PROG 1 | Programko na Čichně</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dongle:wght@400;700&amp;family=Manrope:wght@200..800&amp;display=swap">
+  <link rel="stylesheet" href="../css/styl.css">
+  <script src="../js/menu.js"></script>
+  <link rel="icon" type="image/svg+xml" href="../obrazky/favicon-programko.svg">
+</head>
+<body>
+  <header>
+    <a class="znacka" href="../index.html">
+      <img src="../obrazky/logo-programko.png" alt="<p>rograMko">
+    </a>
+    <button class="burger" type="button" aria-label="Otevřít menu" onclick="prepnoutMenu()">☰</button>
+    <nav class="horni-menu" id="horni-menu">
+      <a href="../index.html">Domů</a>
+      <a href="../vzdelavani.html">Vzdělávání</a>
+      <a href="../o-projektu.html">O projektu</a>
+      <a href="../o-autorovi.html">O autorovi</a>
+    </nav>
+  </header>
+
+  <main class="stranka predmet-stranka">
+    <div class="predmet-info">
+      <p><a href="index.html">IT3 – vybrat předmět</a></p>
+      <h1>PROG 1</h1>
+      <p class="predmet-ikony"><img src="../obrazky/csharp.svg" alt="Logo C#"></p>
+      <button class="roletka" type="button" onclick="prepnoutLekce('seznam-csharp')"><span><img src="../obrazky/csharp.svg" alt=""> C#</span> ▾</button>
+      <div class="seznam-lekci" id="seznam-csharp">
+        <p>Materiály C# zatím chybí.</p>
+      </div>
+    </div>
+    <div class="predmet-hlavni">
+      <div class="video-panel">
+        <div class="video-obsah">
+          <h2>Jak to funguje</h2>
+          <p>Video zatím chybí</p>
+        </div>
+      </div>
+      <div class="vyklad-panel">
+        <h2>C# – lekce připravujeme</h2>
+        <p>Jakmile přibudou podklady z hodin PROG 1, najdeš tu lekce podle ročníků.</p>
+      </div>
+      <div class="kod-panel">
+        <h2>Praxe – kód z lekce</h2>
+        <p>Kód doplníme společně s lekcemi.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <a class="znacka" href="../index.html"><img src="../obrazky/logo-programko.png" alt="<p>rograMko"></a>
+      <p>© 2026 Programko na Čichně</p>
+    </div>
+    <nav>
+      <a href="../vzdelavani.html">Vzdělávání</a>
+      <a href="../o-projektu.html">O projektu</a>
+      <a href="../o-autorovi.html">O autorovi</a>
+      <a href="../zdroje.html">Zdroje</a>
+    </nav>
+  </footer>
+</body>
+</html>

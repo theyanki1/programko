@@ -1,0 +1,1344 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f6f4f8;
+  color: #2c293b;
+  font-family: Manrope, sans-serif;
+  font-size: 17px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  box-sizing: border-box;
+  position: relative;
+  background-color: #26283f;
+  padding: 10px 8%;
+}
+
+.znacka {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.znacka img {
+  display: block;
+  width: 200px;
+  height: auto;
+}
+
+.horni-menu {
+  font-family: Dongle, sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.horni-menu a {
+  display: inline-block;
+  margin: 5px 0 5px 18px;
+  color: #f8f6fb;
+  text-decoration: none;
+}
+
+.burger {
+  display: none;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: #624980;
+}
+
+.obal {
+  width: 88%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#uvod {
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 40px 0 34px;
+  text-align: center;
+}
+
+#uvod h1 {
+  font-size: 52px;
+  line-height: 0.95;
+}
+
+#uvod .predmet {
+  font-size: 21px;
+}
+
+#uvod .predmet img {
+  width: 125px;
+  height: auto;
+  vertical-align: middle;
+}
+
+#uvod p {
+  font-size: 20px;
+}
+
+#uvod .tlacitko, #uvod .druhe-tlacitko {
+  font-size: 17px;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+
+#uvod .uvod-popis {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+#uvod .uvod-akce {
+  margin: 24px 0 0;
+}
+
+#uvod .uvod-postup {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  max-width: 700px;
+  margin: 28px auto 0;
+  padding: 18px 0 0;
+  border-top: 1px solid #d6cde2;
+  list-style: none;
+}
+
+#uvod .uvod-postup li {
+  font-family: Dongle, sans-serif;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+#uvod .uvod-postup strong {
+  margin-right: 5px;
+  color: #624980;
+}
+
+#uvod .uvod-poznamka {
+  margin: 16px 0 0;
+  color: #746d80;
+  font-family: Manrope, sans-serif;
+  font-size: 14px;
+}
+
+h1 {
+  font-size: 38px;
+  margin: 16px 0;
+}
+
+h2 {
+  font-size: 23px;
+}
+
+.predmet, .zvyrazneni {
+  color: #624980;
+  font-weight: bold;
+}
+
+.tlacitko, .druhe-tlacitko {
+  display: inline-block;
+  padding: 11px 8px;
+  margin: 2px;
+  border: 1px solid #6c5099;
+  border-radius: 6px;
+  font-family: Manrope, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.tlacitko {
+  background-color: #6c5099;
+  color: #ffffff;
+}
+
+.druhe-tlacitko {
+  background-color: #ffffff;
+  color: #624980;
+}
+
+.stranka {
+  width: 84%;
+  max-width: 1100px;
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 22px 0 30px;
+}
+
+.vyber-tridy {
+  text-align: center;
+}
+
+.vyber-tridy .trida {
+  margin: 10px auto;
+}
+
+.vyber-predmetu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.trida {
+  display: block;
+  width: 250px;
+  margin: 10px 0;
+  padding: 14px 5px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.dostupna {
+  background-color: #e8e3f0;
+}
+
+.stav {
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.predmet-ikony img {
+  width: 30px;
+  height: 30px;
+  margin: 8px 3px 0;
+}
+
+.predmet-stranka {
+  display: flex;
+  align-items: stretch;
+  padding-top: 30px;
+}
+
+.predmet-info {
+  width: 240px;
+  box-sizing: border-box;
+  padding: 18px;
+  margin-right: 20px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+  min-height: calc(100vh - 140px);
+}
+
+.predmet-info h1 {
+  margin: 12px 0;
+}
+
+.predmet-hlavni {
+  flex: 1;
+  min-width: 0;
+  /* Mrizka drzi vyklad vlevo a video s kodem vpravo */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  grid-template-rows: auto 1fr;
+  gap: 20px;
+  min-height: calc(100vh - 140px);
+}
+
+.vyklad-panel, .video-panel, .kod-panel {
+  padding: 18px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.video-panel {
+  display: flex;
+  align-items: center;
+  grid-column: 2;
+  grid-row: 1;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+.vyklad-panel {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  min-height: 390px;
+  box-sizing: border-box;
+}
+
+.kod-panel {
+  grid-column: 2;
+  grid-row: 2;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.video-obsah {
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 16 / 9;
+  background-color: #f6f4f8;
+}
+
+.prepinace {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 50px;
+  margin-left: 18px;
+}
+
+.prepinace button {
+  margin: 4px 0;
+}
+
+.obsah-lekce, .seznam-lekci {
+  display: none;
+}
+
+.seznam-lekci {
+  max-height: 320px;
+  margin-bottom: 12px;
+  overflow: auto;
+}
+
+.seznam-lekci a {
+  display: block;
+  padding: 5px 8px;
+  color: #2c293b;
+  text-decoration: none;
+}
+
+.seznam-lekci a:hover {
+  background-color: #e8e3f0;
+}
+
+.male-tlacitko {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #f6f4f8;
+  color: #2c293b;
+  font-family: Manrope, sans-serif;
+  font-weight: bold;
+}
+
+.male-tlacitko.zvolene {
+  background-color: #e8e3f0;
+}
+
+#animace, #video-misto {
+  width: 100%;
+  height: 100%;
+}
+
+#video-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.kod {
+  overflow: auto;
+}
+
+.kod-panel .kod {
+  flex: 1;
+  margin: 0;
+  padding: 10px;
+  background-color: #f6f4f8;
+}
+
+.kod-panel .odsazeny-kod {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  white-space: pre;
+  tab-size: 2;
+}
+
+.odsazeny-kod code, .surove-sloupce pre.kod code {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.kod-panel p:last-child {
+  margin: 12px 0 0;
+}
+
+.kod-panel .druhe-tlacitko {
+  display: block;
+  margin: 0;
+  text-align: center;
+}
+
+.zvyrazneny-kod {
+  font-weight: bold;
+  color: #624980;
+}
+
+.surove-sloupce .zvyrazneny-kod {
+  color: #c62838;
+}
+
+.typ-tagu {
+  margin: 8px 0 16px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.surove-sloupce pre.kod {
+  margin: 0;
+  padding: 8px 0;
+  overflow: auto;
+  background-color: #f6f4f8;
+  font-family: "Manrope", sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  white-space: pre;
+  tab-size: 2;
+}
+
+.radek-kodu {
+  display: block;
+  padding: 0 8px;
+}
+
+.ovlivneny-kod {
+  padding-left: 5px;
+  border-left: 3px solid #9db9aa;
+  background-color: #e8f0ea;
+}
+
+.zvyraznena-ikona img {
+  padding: 2px;
+  border: 2px solid #c62838;
+  border-radius: 4px;
+}
+
+.surova-lekce {
+  min-height: calc(100vh - 80px);
+  padding-top: 20px;
+}
+
+.surove-sloupce {
+  display: flex;
+}
+
+.surove-sloupce > div {
+  width: 50%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #ccc2dc;
+  background-color: #ffffff;
+}
+
+.ukazka-prohlizece {
+  border: 1px solid #ccc2dc;
+  background-color: #ffffff;
+}
+
+.ukazka-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-bottom: 1px solid #ccc2dc;
+  background-color: #f0eef2;
+  font-size: 15px;
+}
+
+.ukazka-tab img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.zvyraznena-zalozka span {
+  color: #c62838;
+  font-weight: bold;
+}
+
+.ukazka-prohlizece iframe {
+  display: block;
+  width: 100%;
+  height: 330px;
+  border: 0;
+}
+
+.ukazka-vysvetleni {
+  margin: 0;
+  padding: 10px 12px;
+  border-top: 1px solid #ccc2dc;
+  background-color: #f6f4f8;
+  color: #b32635;
+}
+
+.roletka {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #2c293b;
+  font-family: Manrope, sans-serif;
+  font-size: 21px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.roletka img {
+  width: 34px;
+  height: 34px;
+  vertical-align: middle;
+}
+
+.lekce-skupina {
+  display: none;
+  margin-bottom: 20px;
+}
+
+.lekce h3 {
+  margin-bottom: 8px;
+}
+
+.lekce {
+  margin: 18px 0;
+  padding: 3px 14px;
+  background-color: #ffffff;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+}
+
+.kod {
+  font-family: Manrope, sans-serif;
+  color: #403454;
+}
+
+.technologie span {
+  display: inline-block;
+  margin: 8px 8px 8px 0;
+  text-align: center;
+}
+
+.projekt {
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.projekt-blok {
+  margin: 8px 0;
+  padding: 8px 20px;
+  background-color: #ffffff;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+}
+
+.projekt-blok .hosting img {
+  vertical-align: middle;
+}
+
+.technologie img {
+  width: 58px;
+  height: 58px;
+}
+
+.hosting img {
+  width: 42px;
+  height: 42px;
+}
+
+.stranka-zdroje {
+  text-align: center;
+}
+
+.stranka-prispevek {
+  max-width: 1100px;
+}
+
+.prispevek-blok, .prispevek-kontakt {
+  margin: 20px 0;
+  padding: 18px 22px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.prispevek-blok li {
+  margin: 8px 0;
+}
+
+.prispevek-kontakt {
+  text-align: center;
+  background-color: #e8e3f0;
+}
+
+.autor-stranka {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+}
+
+.autor-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 28px 20px;
+  background-color: #26283f;
+  background-image: url("../obrazky/autor-pozadi.png");
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+  text-align: center;
+}
+
+.autor-hero::after {
+  /* Vlna je nad spodkem vsech tri postav a schova jejich ustrizeni */
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: url("../obrazky/autor-vlna-v2.png");
+  background-position: center calc(50% - 25px);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.autor-hero-obsah {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.autor-hero-leva, .autor-hero-prava {
+  /* Dve vedlejsi postavy jsou za hlavni fotkou */
+  position: absolute;
+  top: 16%;
+  z-index: 0;
+  width: 400px;
+  max-width: 27%;
+  height: auto;
+}
+
+.autor-hero-leva {
+  left: calc(50% - 450px);
+  opacity: 0.84;
+  transform: rotate(5deg);
+  filter: saturate(0.78) drop-shadow(0 10px 12px rgba(20, 18, 40, 0.35));
+}
+
+.autor-hero-prava {
+  right: calc(50% - 450px);
+  opacity: 0.7;
+  transform: rotate(-5deg);
+  filter: saturate(0.55) drop-shadow(0 10px 12px rgba(20, 18, 40, 0.35));
+}
+
+.autor-fotka {
+  display: block;
+  position: relative;
+  z-index: 1;
+  top: 65px;
+  width: 420px;
+  max-width: 75%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.autor-hero-sdeleni {
+  position: relative;
+  z-index: 3;
+}
+
+.autor-hero .autor-spojeni {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 10px;
+}
+
+.autor-spojeni img {
+  width: 175px;
+  height: auto;
+}
+
+.autor-spojeni span {
+  font-family: Dongle, sans-serif;
+  font-size: 50px;
+  line-height: 1;
+}
+
+.autor-spojeni strong {
+  font-family: Manrope, sans-serif;
+  font-size: 26px;
+}
+
+.autor-hero h1 {
+  position: relative;
+  z-index: 2;
+  margin: 8px 0 15px;
+  font-family: Dongle, sans-serif;
+  font-size: 7vw;
+  line-height: 0.95;
+}
+
+.autor-hero h1 span {
+  display: block;
+  white-space: nowrap;
+}
+
+.autor-hero h1 .autor-druhy-radek {
+  color: #bedac9;
+}
+
+.autor-hero p {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  margin: 15px auto;
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.autor-hero .tlacitko {
+  background-color: #bedac9;
+  border-color: #bedac9;
+  color: #26283f;
+}
+
+.autor-hero .druhe-tlacitko {
+  color: #26283f;
+}
+
+.autor-obsah {
+  width: 84%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 0 75px;
+}
+
+.autor-obsah h2 {
+  font-size: 29px;
+}
+
+.autor-obsah h3 {
+  font-size: 20px;
+}
+
+.autor-uvodni-text, .autor-uvodni-karta {
+  max-width: 1100px;
+  margin: 0 auto 55px;
+}
+
+.autor-uvodni-text p, .autor-uvodni-karta p {
+  line-height: 1.55;
+}
+
+.autor-uvodni-karta {
+  padding: 22px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.autor-uvodni-karta h2 img, .autor-persony h2 img {
+  width: 160px;
+  height: auto;
+  vertical-align: middle;
+}
+
+.autor-dva, .autor-kroky, .autor-srovnani {
+  display: flex;
+  gap: 16px;
+}
+
+.autor-karta, .autor-krok, .autor-vyzva, .autor-pribeh, .autor-kontakt {
+  padding: 22px;
+  border: 1px solid #ccc2dc;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.autor-karta {
+  flex: 1;
+}
+
+.autor-karta h2, .autor-karta h3, .autor-krok h3 {
+  margin-top: 0;
+}
+
+.autor-karta p, .autor-krok p, .autor-pribeh p {
+  line-height: 1.5;
+}
+
+.autor-pro-koho-uvod {
+  margin-bottom: 45px;
+}
+
+.autor-persony {
+  margin-bottom: 55px;
+  text-align: center;
+}
+
+.autor-persony .autor-dva {
+  margin-bottom: 22px;
+}
+
+.autor-skupina-nadpis, .autor-skupina-texty {
+  display: none;
+}
+
+.autor-persona {
+  text-align: left;
+}
+
+.autor-persona-obrazek {
+  display: block;
+  width: 220px;
+  height: 190px;
+  margin: 0 auto 15px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.autor-persona h3 {
+  margin-bottom: 12px;
+}
+
+.autor-persona .autor-problem, .autor-persona .autor-prinos {
+  margin: 10px 0;
+  padding: 11px;
+  border-radius: 6px;
+}
+
+.autor-persona .autor-problem {
+  background-color: #f0eef2;
+  color: #746d80;
+}
+
+.autor-persona .autor-prinos {
+  background-color: #e8e3f0;
+  color: #624980;
+  font-weight: bold;
+}
+
+.autor-vyzva {
+  margin: 40px 0 55px;
+  background-color: #e8e3f0;
+  text-align: center;
+}
+
+.autor-nadpis, .autor-odkaz {
+  text-align: center;
+}
+
+.autor-kroky {
+  flex-wrap: wrap;
+}
+
+.autor-krok {
+  flex: 1;
+  min-width: 150px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.autor-krok img {
+  display: block;
+  width: 74px;
+  height: 74px;
+  margin: 0 auto 10px;
+}
+
+.autor-krok h3 {
+  margin-bottom: 5px;
+}
+
+.autor-krok p {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+.autor-odkaz {
+  margin: 20px 0 60px;
+}
+
+.autor-srovnani-obal {
+  margin: 0 0 55px;
+  text-align: center;
+}
+
+.autor-srovnani {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.autor-karta-programko {
+  background-color: #e8e3f0;
+  border-color: #6c5099;
+}
+
+.autor-karta-sesit {
+  background-color: #f0eef2;
+  color: #746d80;
+}
+
+.autor-srovnani-obrazek {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+.autor-karta-programko h3 img {
+  width: 135px;
+  height: auto;
+  vertical-align: middle;
+}
+
+.autor-vlastnost {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 13px 0;
+}
+
+.autor-vlastnost img {
+  width: 23px;
+  height: 23px;
+}
+
+.autor-pribeh {
+  max-width: 1100px;
+  margin: 0 auto 55px;
+}
+
+.autor-kontakt {
+  background-color: #26283f;
+  color: #ffffff;
+  text-align: center;
+}
+
+.autor-kontakt .tlacitko {
+  background-color: #bedac9;
+  border-color: #bedac9;
+  color: #26283f;
+}
+
+.autor-kontakt p a {
+  color: #ffffff;
+}
+
+.socialni-site {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.socialni-site a, .socialni-site button {
+  display: inline-block;
+  box-sizing: border-box;
+  width: 58px;
+  height: 58px;
+  padding: 11px;
+  border: 1px solid #8d879f;
+  border-radius: 6px;
+  background-color: #403b59;
+  vertical-align: middle;
+}
+
+.socialni-site img {
+  display: block;
+  width: 34px;
+  height: 34px;
+}
+th, td {
+  border: 1px solid #ccc2dc;
+  padding: 4px 8px;
+}
+
+input {
+  width: 140px;
+  padding: 5px;
+  font-size: 17px;
+}
+
+#vysledek {
+  color: #624980;
+  font-weight: bold;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 24px 8%;
+  background-color: #26283f;
+  color: #e7dcf3;
+}
+
+footer p {
+  margin: 3px 0 0;
+  font-size: 12px;
+}
+
+footer .znacka img {
+  width: 150px;
+}
+
+footer nav {
+  font-family: Dongle, sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+footer nav a {
+  display: block;
+  margin: 0;
+  color: #f8f6fb;
+}
+
+@media (min-width: 701px) {
+  body {
+    font-family: Dongle, sans-serif;
+    font-size: 29px;
+    line-height: 1.1;
+  }
+
+  h1, h2, h3 {
+    font-family: Dongle, sans-serif;
+    line-height: 1;
+  }
+
+  h1 { font-size: 60px; }
+  h2 { font-size: 46px; }
+  h3 { font-size: 34px; }
+
+  p, li { line-height: 1.1; }
+
+  #uvod h1 { font-size: 74px; }
+  #uvod .predmet, #uvod p { font-size: 32px; }
+  .trida { font-size: 32px; }
+  .stav { font-size: 26px; }
+
+  .tlacitko, .druhe-tlacitko, #uvod .tlacitko, #uvod .druhe-tlacitko {
+    font-family: Dongle, sans-serif;
+    font-size: 28px;
+    line-height: 1;
+  }
+
+  button {
+    font-family: Dongle, sans-serif;
+    font-size: 26px;
+  }
+
+  .male-tlacitko {
+    font-family: Manrope, sans-serif;
+    font-size: 15px;
+  }
+
+  .roletka {
+    font-family: Dongle, sans-serif;
+    font-size: 34px;
+  }
+
+  .autor-obsah h2 { font-size: 46px; }
+  .autor-obsah h3 { font-size: 34px; }
+  .autor-hero p { font-size: 30px; line-height: 1.1; }
+  .autor-uvodni-text p, .autor-uvodni-karta p,
+  .autor-karta p, .autor-krok p, .autor-pribeh p {
+    line-height: 1.1;
+  }
+
+  .kod {
+    font-family: Manrope, sans-serif;
+    font-size: 17px;
+    line-height: 1.4;
+  }
+
+  input, select, textarea {
+    font-family: Manrope, sans-serif;
+    font-size: 16px;
+  }
+
+  footer p { font-size: 26px; }
+}
+
+@media (min-width: 1101px) {
+  .predmet-stranka {
+    width: 94%;
+    max-width: none;
+  }
+
+  .predmet-info {
+    width: 22%;
+    flex-shrink: 0;
+  }
+
+  .predmet-hlavni {
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 36%);
+  }
+}
+
+@media (min-width: 1150px) {
+  .autor-hero h1 {
+    font-size: 80px;
+  }
+}
+
+@media (max-width: 1100px) {
+  /* Na uzsi obrazovce se tri sloupce lekce seradi pod sebe */
+  .autor-hero::after {
+    background-position: center bottom;
+    background-size: auto 125%;
+  }
+
+  .autor-hero-leva, .autor-hero-prava {
+    top: calc(48% - 27vw + 35px);
+  }
+
+  .predmet-stranka {
+    display: block;
+  }
+
+  .predmet-info, .predmet-hlavni {
+    width: auto;
+    margin: 0 0 20px;
+    min-height: 0;
+  }
+
+  .predmet-hlavni {
+    display: block;
+  }
+
+  .predmet-hlavni .video-panel,
+  .predmet-hlavni .vyklad-panel {
+    margin-bottom: 20px;
+  }
+
+  .predmet-hlavni .vyklad-panel {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .autor-hero-leva, .autor-hero-prava {
+    top: calc(48% - 49vw + 35px);
+    width: 49vw;
+    max-width: none;
+  }
+
+  .autor-hero-leva {
+    left: -11vw;
+  }
+
+  .autor-hero-prava {
+    right: -11vw;
+  }
+
+  .autor-fotka {
+    width: 60vw;
+    max-width: 100%;
+    top: 65px;
+  }
+
+  .autor-uvodni-karta h2 img, .autor-persony h2 img {
+    width: 125px;
+  }
+
+  .autor-spojeni img {
+    width: 115px;
+  }
+
+  .autor-spojeni span {
+    font-size: 34px;
+  }
+
+  .autor-spojeni strong {
+    font-size: 20px;
+  }
+
+  .autor-hero h1 {
+    font-size: 8vw;
+  }
+
+  .socialni-site {
+    gap: 4px;
+  }
+
+  .socialni-site a, .socialni-site button {
+    width: 42px;
+    height: 42px;
+    padding: 8px;
+  }
+
+  .socialni-site img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .autor-obsah {
+    width: 90%;
+    padding-top: 30px;
+  }
+
+  .autor-dva, .autor-srovnani {
+    display: block;
+  }
+
+  .autor-persony .autor-persona-skupina {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 16px;
+    border: 1px solid #ccc2dc;
+    border-radius: 6px;
+    background-color: #ffffff;
+  }
+
+  .autor-persony .autor-persona-skupina .autor-karta {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .autor-persona-skupina .autor-persona-obrazek {
+    width: 100%;
+    height: 140px;
+    margin: 0;
+    object-fit: contain;
+  }
+
+  .autor-persona-skupina .autor-persona h3,
+  .autor-persona-skupina .autor-persona p {
+    display: none;
+  }
+
+  .autor-skupina-nadpis, .autor-skupina-texty {
+    display: block;
+    grid-column: 1 / -1;
+  }
+
+  .autor-skupina-nadpis {
+    margin: 0;
+  }
+
+  .autor-skupina-texty p {
+    margin: 8px 0 0;
+    padding: 11px;
+    border-radius: 6px;
+    text-align: left;
+  }
+
+  .autor-skupina-texty .autor-problem {
+    background-color: #f0eef2;
+    color: #746d80;
+  }
+
+  .autor-skupina-texty .autor-prinos {
+    background-color: #e8e3f0;
+    color: #624980;
+    font-weight: bold;
+  }
+
+  .autor-dva .autor-karta, .autor-srovnani .autor-karta {
+    margin-bottom: 16px;
+  }
+
+  .predmet-stranka {
+    display: block;
+  }
+
+  .predmet-info {
+    width: auto;
+    margin: 0 0 20px;
+  }
+
+  .predmet-hlavni {
+    display: none;
+  }
+
+  .predmet-hlavni.zobrazena-lekce {
+    display: block;
+  }
+
+  .surove-sloupce {
+    display: block;
+  }
+
+  .surove-sloupce > div {
+    width: auto;
+  }
+
+  .burger {
+    display: block;
+    width: 58px;
+    height: 58px;
+    margin-left: auto;
+    border: 0;
+    border-radius: 6px;
+    background-color: #403b59;
+    color: #ffffff;
+    font-family: Manrope, sans-serif;
+    font-size: 30px;
+  }
+
+  .horni-menu {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 0;
+    background-color: #26283f;
+    text-align: center;
+    z-index: 1;
+  }
+
+  .horni-menu a {
+    display: block;
+    margin: 4px 0;
+  }
+
+  #uvod h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 360px) {
+  .autor-hero h1 {
+    font-size: 24px;
+  }
+}
