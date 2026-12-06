@@ -705,18 +705,17 @@ h2 {
 .autor-hero h1 {
   position: relative;
   z-index: 2;
-  margin: 8px 0 15px;
+  margin: 8px 0 0;
   font-family: Dongle, sans-serif;
   font-size: 7vw;
   line-height: 0.95;
 }
 
-.autor-hero h1 span {
-  display: block;
-  white-space: nowrap;
-}
-
-.autor-hero h1 .autor-druhy-radek {
+.autor-hero h2 {
+  margin: 0 0 18px;
+  font-family: Dongle, sans-serif;
+  font-size: 5.3vw;
+  line-height: 1;
   color: #bedac9;
 }
 
@@ -737,6 +736,12 @@ h2 {
 
 .autor-hero .druhe-tlacitko {
   color: #26283f;
+}
+
+.autor-hero-akce {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
 
 .autor-obsah {
@@ -1114,6 +1119,10 @@ footer nav a {
   .autor-hero h1 {
     font-size: 80px;
   }
+
+  .autor-hero h2 {
+    font-size: 60px;
+  }
 }
 
 @media (max-width: 1100px) {
@@ -1189,7 +1198,46 @@ footer nav a {
   }
 
   .autor-hero h1 {
+    font-size: 10vw;
+    white-space: nowrap;
+  }
+
+  .autor-hero h2 {
     font-size: 8vw;
+    white-space: nowrap;
+    margin-bottom: 12px;
+  }
+
+  .autor-hero-obsah {
+    padding-bottom: 18px;
+  }
+
+  .autor-fotka {
+    width: 52vw;
+    top: 42px;
+  }
+
+  .autor-hero-leva, .autor-hero-prava {
+    top: calc(48% - 45vw + 35px);
+    width: 45vw;
+  }
+
+  .autor-hero-popis {
+    max-width: 340px;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .autor-hero-akce {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .autor-hero-akce a {
+    width: 85%;
+    box-sizing: border-box;
+    font-size: 18px;
   }
 
   .socialni-site {
@@ -1339,6 +1387,6 @@ footer nav a {
 
 @media (max-width: 360px) {
   .autor-hero h1 {
-    font-size: 24px;
+    font-size: 9.5vw;
   }
 }
