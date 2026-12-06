@@ -638,6 +638,10 @@ h2 {
   margin: 0 auto;
 }
 
+.autor-postavy {
+  display: contents;
+}
+
 .autor-hero-leva, .autor-hero-prava {
   /* Dve vedlejsi postavy jsou za hlavni fotkou */
   position: absolute;
@@ -1164,19 +1168,30 @@ footer nav a {
 @media (max-width: 700px) {
   .autor-hero {
     min-height: calc(100vh - 80px);
+    min-height: calc(100svh - 80px);
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    padding: 80px 14px 18px;
+    justify-content: flex-end;
+    padding: 24px 14px 18px;
   }
 
   .autor-hero::after {
-    /* Vlna schova spodek postav ale ne jejich oblicej */
+    /* Vlna se drzi u fotek i kdyz ma telefon jinou vysku */
+    inset: auto 0 0;
+    height: min(120vw, 500px);
     background-position: center bottom;
   }
 
+  .autor-postavy {
+    display: block;
+    position: relative;
+    height: 53vw;
+  }
+
   .autor-hero-leva, .autor-hero-prava {
-    top: 115px;
+    top: auto;
+    bottom: 0;
     width: 45vw;
     max-width: none;
   }
@@ -1190,9 +1205,13 @@ footer nav a {
   }
 
   .autor-fotka {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
     width: 52vw;
     max-width: 100%;
-    top: 10px;
+    top: auto;
+    transform: translateX(-50%);
   }
 
   .autor-uvodni-karta h2 img, .autor-persony h2 img {
@@ -1227,15 +1246,13 @@ footer nav a {
   }
 
   .autor-hero-obsah {
-    flex: 1;
     display: flex;
     flex-direction: column;
-    padding-bottom: 0;
+    margin: 0 auto;
   }
 
   .autor-hero-sdeleni {
-    /* Nadpis a tlacitka drzi u sebe dole pod obrazky */
-    margin-top: auto;
+    margin-top: 24px;
   }
 
   .autor-hero-texty {
