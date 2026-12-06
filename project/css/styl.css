@@ -1161,13 +1161,19 @@ footer nav a {
 }
 
 @media (max-width: 700px) {
+  .autor-hero {
+    min-height: 0;
+    display: block;
+    padding: 18px 14px;
+  }
+
   .autor-hero::after {
-    /* Vlnu posuneme nad nadpis aby zakryvala jen spodek postav */
-    background-position: center calc(100% - 75px);
+    /* Vlna schova pouze spodni okraj postav */
+    background-position: center calc(100% - 50px);
   }
 
   .autor-hero-leva, .autor-hero-prava {
-    top: calc(48% - 45vw + 35px);
+    top: 55px;
     width: 45vw;
     max-width: none;
   }
@@ -1183,7 +1189,7 @@ footer nav a {
   .autor-fotka {
     width: 52vw;
     max-width: 100%;
-    top: 42px;
+    top: 10px;
   }
 
   .autor-uvodni-karta h2 img, .autor-persony h2 img {
@@ -1214,12 +1220,20 @@ footer nav a {
   }
 
   .autor-hero-obsah {
-    padding-bottom: 18px;
+    padding-bottom: 0;
   }
 
-  .autor-hero-popis {
+  .autor-hero-texty {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    width: 100%;
+  }
+
+  .autor-hero .autor-hero-popis {
+    width: 100%;
     max-width: 340px;
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.4;
   }
 
@@ -1227,10 +1241,12 @@ footer nav a {
     display: none;
   }
 
-  .autor-hero-akce {
+  .autor-hero .autor-hero-akce {
+    width: 100%;
     flex-direction: row;
     align-items: center;
     gap: 6px;
+    margin-bottom: 0;
   }
 
   .autor-hero-akce a {
@@ -1346,6 +1362,23 @@ footer nav a {
 
   .predmet-hlavni.zobrazena-lekce {
     display: block;
+  }
+
+  .kod-panel {
+    min-width: 0;
+  }
+
+  .kod-panel .kod {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: scroll;
+  }
+
+  .kod-panel .odsazeny-kod {
+    /* Kod zustane siroky podle nejdelsiho radku a karta se posouva */
+    width: max-content;
+    min-width: 100%;
   }
 
   .surove-sloupce {

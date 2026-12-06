@@ -194,6 +194,7 @@
         <a href="#predmet-hlavni" onclick="zobrazLekci('css-potomek')">Selektor potomka</a>
         <a href="#predmet-hlavni" onclick="zobrazLekci('css-dite')">Selektor přímého dítěte &gt;</a>
         <a href="#predmet-hlavni" onclick="zobrazLekci('css-skupina')">Více selektorů najednou</a>
+        <a href="#predmet-hlavni" onclick="zobrazLekci('css-overflow-x')">overflow-x</a>
       </div>
       <button class="roletka" type="button" onclick="prepnoutLekce('seznam-js')"><span><img src="../obrazky/javascript.svg" alt=""> JavaScript</span> ▾</button>
       <div class="seznam-lekci" id="seznam-js">
@@ -1889,6 +1890,14 @@
           <p><strong>Jak se píše:</strong> if (jmeno == null) { return; }</p>
           <div id="js-null-kod" style="display: none"><pre class="odsazeny-kod"><code><span class="radek-kodu">&lt;!DOCTYPE html&gt;</span><span class="radek-kodu">&lt;html lang=&quot;cs&quot;&gt;</span><span class="radek-kodu">  &lt;head&gt;</span><span class="radek-kodu">    &lt;meta charset=&quot;UTF-8&quot;&gt;</span><span class="radek-kodu">    &lt;title&gt;Ahoj světe&lt;/title&gt;</span><span class="radek-kodu">  &lt;/head&gt;</span><span class="radek-kodu">  &lt;body&gt;</span><span class="radek-kodu">    &lt;h1&gt;Ahoj světe!&lt;/h1&gt;</span><span class="radek-kodu">    &lt;p id=&quot;zprava&quot;&gt;Před spuštěním&lt;/p&gt;&lt;a id=&quot;odkaz&quot; href=&quot;#&quot;&gt;Ukázkový odkaz&lt;/a&gt;&lt;img id=&quot;obrazek&quot; alt=&quot;Ukázka&quot; width=&quot;40&quot;&gt;&lt;button onclick=&quot;ukaz()&quot;&gt;Vyzkoušet&lt;/button&gt;</span><span class="radek-kodu">    &lt;script&gt;</span><span class="radek-kodu">    function ukaz() {</span><span class="radek-kodu">      let jmeno = null;</span><span class="radek-kodu">      if (jmeno == <span class="zvyrazneny-kod">null</span>) {</span><span class="radek-kodu">        document.getElementById(&quot;zprava&quot;).textContent = &quot;Otázka byla zrušena&quot;;</span><span class="radek-kodu">      }</span><span class="radek-kodu">    }</span><span class="radek-kodu">    &lt;/script&gt;</span><span class="radek-kodu">  &lt;/body&gt;</span><span class="radek-kodu">&lt;/html&gt;</span></code></pre></div>
           <div id="js-null-vystup" style="display: none"><p>Hodnota null znamená zrušenou otázku, proto se vypíše zpráva.</p></div>
+        </div>
+        <div class="obsah-lekce" id="css-overflow-x">
+          <h2>overflow-x</h2>
+          <p><strong>Co dělá:</strong> Určí, zda se příliš dlouhý obsah dá posouvat do stran.</p>
+          <p><strong>Proč to používáme:</strong> Na mobilu díky ní přečtete i dlouhý řádek kódu.</p>
+          <p><strong>Jak se píše:</strong> Do pravidla CSS napište overflow-x: scroll;. Selektor před složenými závorkami určuje, na co pravidlo platí.</p>
+          <div id="css-overflow-x-kod" style="display: none"><pre class="odsazeny-kod"><code><span class="radek-kodu">&lt;!DOCTYPE html&gt;</span><span class="radek-kodu">&lt;html lang=&quot;cs&quot;&gt;</span><span class="radek-kodu">  &lt;head&gt;</span><span class="radek-kodu">    &lt;meta charset=&quot;UTF-8&quot;&gt;</span><span class="radek-kodu">    &lt;title&gt;Ahoj světe&lt;/title&gt;</span><span class="radek-kodu">    &lt;style&gt;</span><span class="radek-kodu">      .ukazka {</span><span class="radek-kodu">        width: 180px;</span><span class="radek-kodu">        white-space: nowrap;</span><span class="radek-kodu">        <span class="zvyrazneny-kod">overflow-x: scroll;</span></span><span class="radek-kodu">        border: 1px solid #ccc2dc;</span><span class="radek-kodu">      }</span><span class="radek-kodu">    &lt;/style&gt;</span><span class="radek-kodu">  &lt;/head&gt;</span><span class="radek-kodu">  &lt;body&gt;</span><span class="radek-kodu">    &lt;h1&gt;Ahoj světe!&lt;/h1&gt;</span><span class="radek-kodu">    &lt;div class=&quot;ukazka&quot;&gt;</span><span class="radek-kodu">      &lt;span style=&quot;display: inline-block; width: 450px;&quot;&gt;</span><span class="radek-kodu">        Dlouhý řádek můžete posunout do strany.</span><span class="radek-kodu">      &lt;/span&gt;</span><span class="radek-kodu">    &lt;/div&gt;</span><span class="radek-kodu">  &lt;/body&gt;</span><span class="radek-kodu">&lt;/html&gt;</span></code></pre></div>
+          <div id="css-overflow-x-vystup" style="display: none"><p>Posuňte ukázku do strany a přečtěte celý řádek.</p></div>
         </div>
       </div>
       <div class="kod-panel">

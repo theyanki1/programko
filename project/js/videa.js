@@ -199,4 +199,5 @@ let videa = {
   "js-or": "",
   "js-not": "",
   "js-null": "",
+  "css-overflow-x": "",
 };
