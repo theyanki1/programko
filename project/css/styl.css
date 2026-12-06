@@ -1177,9 +1177,10 @@ footer nav a {
   }
 
   .autor-hero::after {
-    /* Vlna se drzi u fotek i kdyz ma telefon jinou vysku */
+    /* Vlna prekryje ustrizeny spodek fotek */
     inset: auto 0 0;
-    height: min(120vw, 500px);
+    height: calc(120vw + 115px);
+    max-height: 615px;
     background-position: center bottom;
   }
 
