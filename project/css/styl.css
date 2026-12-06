@@ -1161,9 +1161,14 @@ footer nav a {
 }
 
 @media (max-width: 700px) {
+  .autor-hero::after {
+    /* Vlnu posuneme nad nadpis aby zakryvala jen spodek postav */
+    background-position: center calc(100% - 75px);
+  }
+
   .autor-hero-leva, .autor-hero-prava {
-    top: calc(48% - 49vw + 35px);
-    width: 49vw;
+    top: calc(48% - 45vw + 35px);
+    width: 45vw;
     max-width: none;
   }
 
@@ -1176,9 +1181,9 @@ footer nav a {
   }
 
   .autor-fotka {
-    width: 60vw;
+    width: 52vw;
     max-width: 100%;
-    top: 65px;
+    top: 42px;
   }
 
   .autor-uvodni-karta h2 img, .autor-persony h2 img {
@@ -1198,28 +1203,18 @@ footer nav a {
   }
 
   .autor-hero h1 {
-    font-size: 10vw;
+    font-size: 13vw;
     white-space: nowrap;
   }
 
   .autor-hero h2 {
-    font-size: 8vw;
+    font-size: 9.5vw;
     white-space: nowrap;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
   }
 
   .autor-hero-obsah {
     padding-bottom: 18px;
-  }
-
-  .autor-fotka {
-    width: 52vw;
-    top: 42px;
-  }
-
-  .autor-hero-leva, .autor-hero-prava {
-    top: calc(48% - 45vw + 35px);
-    width: 45vw;
   }
 
   .autor-hero-popis {
@@ -1228,16 +1223,28 @@ footer nav a {
     line-height: 1.4;
   }
 
+  .autor-hero-popis-dalsi {
+    display: none;
+  }
+
   .autor-hero-akce {
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
   }
 
   .autor-hero-akce a {
-    width: 85%;
     box-sizing: border-box;
-    font-size: 18px;
+    font-size: 15px;
+    margin: 0;
+  }
+
+  .autor-hero-akce .tlacitko {
+    width: 60%;
+  }
+
+  .autor-hero-akce .druhe-tlacitko {
+    width: 38%;
   }
 
   .socialni-site {
@@ -1387,6 +1394,6 @@ footer nav a {
 
 @media (max-width: 360px) {
   .autor-hero h1 {
-    font-size: 9.5vw;
+    font-size: 12vw;
   }
 }
